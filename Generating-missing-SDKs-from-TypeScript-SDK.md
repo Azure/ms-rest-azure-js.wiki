@@ -1,4 +1,4 @@
-# Generating missing SDKs from TypeScript SDK
+# Generating missing SDKs from Node SDK
 
 ## Prerequisites
 
@@ -97,4 +97,4 @@
     1. `npm install`
     1. `gulp codegen --package ${id of the generated service} [--verbose]` (e.g. `gulp codegen --package arm-batch`)
 
-If everything went fine, commit your new `readme.typescript.md` file.
+If everything went fine, commit your new `readme.typescript.md` file in the **azure-rest-api-specs** and whole SDK directory in **azure-sdk-for-js** repository.
