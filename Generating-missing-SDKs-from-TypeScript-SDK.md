@@ -1,4 +1,4 @@
-# Generating missing SDKs from Node SDK
+# Generating missing SDKs from TypeScript SDK
 
 ## Prerequisites
 
