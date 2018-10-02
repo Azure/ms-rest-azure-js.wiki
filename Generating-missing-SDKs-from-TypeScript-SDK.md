@@ -31,6 +31,7 @@
         - `- repo: azure-sdk-for-js`
     1. Create `readme.typescript.md` fine and:
         1. Copy contents of the `readme.nodejs.md` file.
+        1. Remove `package-version` property.
         1. Change references to nodejs to typescript
             - Command line switches
                 > These settings apply only when `--nodejs` is specified on the command line.
